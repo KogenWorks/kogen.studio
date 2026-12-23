@@ -2,7 +2,7 @@
   "origin": "https://kogen.studio",
   "name": "Kogen Studio",
   "description": "Kogen Studio.",
-  "contact": "contact@kogen.dev",
+  "contact": "almir@optimum.ba",
   "siteType": "content",
   "about": [
     "The Kogen Studio identity website."
@@ -26,7 +26,7 @@
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "consulting",
-      "email": "consulting@optimum.ba"
+      "email": "almir@optimum.ba"
     },
     "sameAs": [
       "https://github.com/optimumBA",
